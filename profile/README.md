@@ -1,4 +1,4 @@
-<img src="../branding/teomer-lockup-on-black-field.svg" alt="TEOMER" width="320">
+<img src="../branding/teomer-app-icon.svg" alt="TEOMER" width="96">
 
 ## Quantitative research. Systematic trading.
 
