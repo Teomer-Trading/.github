@@ -1,8 +1,6 @@
-# TEOMER
+# TEOMER organization profile
 
-Quantitative research. Systematic trading.
+This repository contains the public GitHub
+organization profile and its associated brand assets.
 
-TEOMER develops software and quantitative
-research for proprietary trading.
-
-[teomer.com](https://teomer.com)
+[TEOMER website](https://teomer.com)
